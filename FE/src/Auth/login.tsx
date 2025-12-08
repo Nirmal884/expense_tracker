@@ -13,11 +13,13 @@ const Login: React.FC = () => {
     formState: { errors, isSubmitting },
   } = useForm<Inputs>();
 
-  const onSubmit: SubmitHandler<Inputs> = (data) =>
+  const onSubmit: SubmitHandler<Inputs> = (data) => {
     console.log(data, "Data preloaded....");
+  };
 
   return (
     <div>
+      <h5>Login</h5>
       <form onSubmit={handleSubmit(onSubmit)}>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <label>User Name</label>
